@@ -1,0 +1,241 @@
+{
+  "created": "2026-12-24T09:49:53",
+  "classes": [
+    "Hello",
+    "Happy",
+    "Loud",
+    "Good Morning",
+    "Thank You"
+  ],
+  "train_accuracy": 1.0,
+  "validation_accuracy": 1.0,
+  "validation_loss": 0.0006026241462677717,
+  "test_accuracy": 1.0,
+  "test_loss": 0.0001804875792004168,
+  "test_videos": 20,
+  "correct_predictions": 20,
+  "incorrect_predictions": 0,
+  "precision_macro": 1.0,
+  "recall_macro": 1.0,
+  "f1_macro": 1.0,
+  "precision_weighted": 1.0,
+  "recall_weighted": 1.0,
+  "f1_weighted": 1.0,
+  "per_class": {
+    "Hello": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "Happy": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "Loud": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "Good Morning": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    },
+    "Thank You": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 4.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      4
+    ]
+  ],
+  "inference_latency_ms_median": 4.55,
+  "inference_latency_ms_p95": 6.67,
+  "per_video_predictions": [
+    {
+      "video_id": "1_MVI_5257",
+      "expected": "Loud",
+      "predicted": "Loud",
+      "confidence": 1.0,
+      "correct": true
+    },
+    {
+      "video_id": "1_MVI_9289",
+      "expected": "Loud",
+      "predicted": "Loud",
+      "confidence": 1.0,
+      "correct": true
+    },
+    {
+      "video_id": "1_MVI_9369",
+      "expected": "Loud",
+      "predicted": "Loud",
+      "confidence": 0.9999,
+      "correct": true
+    },
+    {
+      "video_id": "1_MVI_9448",
+      "expected": "Loud",
+      "predicted": "Loud",
+      "confidence": 0.9999,
+      "correct": true
+    },
+    {
+      "video_id": "3_MVI_5264",
+      "expected": "Happy",
+      "predicted": "Happy",
+      "confidence": 0.9996,
+      "correct": true
+    },
+    {
+      "video_id": "3_MVI_5265",
+      "expected": "Happy",
+      "predicted": "Happy",
+      "confidence": 0.9996,
+      "correct": true
+    },
+    {
+      "video_id": "3_MVI_5342",
+      "expected": "Happy",
+      "predicted": "Happy",
+      "confidence": 0.9997,
+      "correct": true
+    },
+    {
+      "video_id": "3_MVI_9542",
+      "expected": "Happy",
+      "predicted": "Happy",
+      "confidence": 0.9997,
+      "correct": true
+    },
+    {
+      "video_id": "48_MVI_0029",
+      "expected": "Hello",
+      "predicted": "Hello",
+      "confidence": 0.9999,
+      "correct": true
+    },
+    {
+      "video_id": "48_MVI_9914",
+      "expected": "Hello",
+      "predicted": "Hello",
+      "confidence": 0.9999,
+      "correct": true
+    },
+    {
+      "video_id": "48_MVI_9956",
+      "expected": "Hello",
+      "predicted": "Hello",
+      "confidence": 0.9999,
+      "correct": true
+    },
+    {
+      "video_id": "48_MVI_9983",
+      "expected": "Hello",
+      "predicted": "Hello",
+      "confidence": 0.9995,
+      "correct": true
+    },
+    {
+      "video_id": "51_MVI_0043",
+      "expected": "Good Morning",
+      "predicted": "Good Morning",
+      "confidence": 0.9999,
+      "correct": true
+    },
+    {
+      "video_id": "51_MVI_0099",
+      "expected": "Good Morning",
+      "predicted": "Good Morning",
+      "confidence": 0.9999,
+      "correct": true
+    },
+    {
+      "video_id": "51_MVI_9934",
+      "expected": "Good Morning",
+      "predicted": "Good Morning",
+      "confidence": 0.9999,
+      "correct": true
+    },
+    {
+      "video_id": "51_MVI_9992",
+      "expected": "Good Morning",
+      "predicted": "Good Morning",
+      "confidence": 0.9999,
+      "correct": true
+    },
+    {
+      "video_id": "55_MVI_0059",
+      "expected": "Thank You",
+      "predicted": "Thank You",
+      "confidence": 0.9999,
+      "correct": true
+    },
+    {
+      "video_id": "55_MVI_0060",
+      "expected": "Thank You",
+      "predicted": "Thank You",
+      "confidence": 0.9998,
+      "correct": true
+    },
+    {
+      "video_id": "55_MVI_0111",
+      "expected": "Thank You",
+      "predicted": "Thank You",
+      "confidence": 0.9998,
+      "correct": true
+    },
+    {
+      "video_id": "55_MVI_9948",
+      "expected": "Thank You",
+      "predicted": "Thank You",
+      "confidence": 0.9999,
+      "correct": true
+    }
+  ],
+  "notes": [
+    "Test accuracy is measured on held-out test videos never used for training, model selection or threshold calibration.",
+    "Live 'confidence' in the app is the model's softmax probability for one window, not a measured accuracy."
+  ]
+}

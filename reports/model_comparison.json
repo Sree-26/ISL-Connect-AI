@@ -1,0 +1,13 @@
+[
+  {
+    "architecture": "lstm",
+    "epochs_completed": 28,
+    "best_epoch": 18,
+    "best_val_loss": 0.0006026241462677717,
+    "best_val_accuracy": 1.0,
+    "training_seconds": 53.5,
+    "parameters": 181637,
+    "inference_latency_ms_median": 5.26,
+    "train_accuracy_unaugmented": 1.0
+  }
+]

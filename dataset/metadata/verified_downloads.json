@@ -1,0 +1,632 @@
+{
+ "Greetings/48. Hello/MVI_0030.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "e8813f5e",
+  "bytes": 16163032,
+  "sha256": "1dae0bc5d76aa58e67e002949dbf16507c6bd24643602d525ba738e0356d5fbe"
+ },
+ "Greetings/48. Hello/MVI_0031.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "40870972",
+  "bytes": 14024412,
+  "sha256": "8be6bea59145971bb708f9ec0abce9aacc26cb07a8fd9b5071feb4bad3a5faba"
+ },
+ "Greetings/48. Hello/MVI_0032.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "0436a4d8",
+  "bytes": 13252996,
+  "sha256": "d0dfd200a95b0094583a7e7eefbd2f228445b82d987f00ae35d85b51b0ec9e61"
+ },
+ "Greetings/48. Hello/MVI_0037.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "0f8029c3",
+  "bytes": 11087200,
+  "sha256": "4d7a45162aea94748f6e34f56a389ff90aa21702480a498f534dfaa63f07d61c"
+ },
+ "Greetings/48. Hello/MVI_0038.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "da47e5bb",
+  "bytes": 12696984,
+  "sha256": "81bf4d0880977311d106d55462addfa85ffdd816eb4da7a3b24efa5b0ed853bc"
+ },
+ "Greetings/48. Hello/MVI_0089.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "79325268",
+  "bytes": 15163632,
+  "sha256": "27dcdf7c417145543126209022411f5f59c7853d4dcbdaf1ab5abdcc06891e88"
+ },
+ "Greetings/48. Hello/MVI_0090.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "a01d449b",
+  "bytes": 15525968,
+  "sha256": "ba5beb94a3ba0dd0430c280e7a3520796eb260b2130b40ebe4f38672280eda9c"
+ },
+ "Greetings/48. Hello/MVI_0091.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "5fcaaa13",
+  "bytes": 17840700,
+  "sha256": "e140e849675e28b04f03e73d2d3d871d7419a14ce2cef752945b66a1e82defde"
+ },
+ "Greetings/48. Hello/MVI_9915.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "0b3cc87e",
+  "bytes": 11495296,
+  "sha256": "88c8e388790c904857d86aa192655deaa9825d16517f2ae20ae4667161c92978"
+ },
+ "Greetings/48. Hello/MVI_9916.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "ddf7face",
+  "bytes": 11123560,
+  "sha256": "434250c48c90e4c98553ba21a4c7090b66bfc0c3bca470f3f554b66e4892af79"
+ },
+ "Greetings/48. Hello/MVI_9917.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "e712c2e2",
+  "bytes": 10892712,
+  "sha256": "61a50323776fe04f732aba8668a1ea8fac09c17d387af26c78a94412f003e7ff"
+ },
+ "Greetings/48. Hello/MVI_9954.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "969dbfe0",
+  "bytes": 15017704,
+  "sha256": "a3a8ea102bf8964f3a0207a4c477c802a3f17391f3ca80aa1d9affa18c2b9ad2"
+ },
+ "Greetings/48. Hello/MVI_9955.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "071d19ab",
+  "bytes": 18231040,
+  "sha256": "0a3e0cb460d8b5a1bc27d4ba95e24ee339653a8b37613e6272e4561f9dfdff6e"
+ },
+ "Greetings/48. Hello/MVI_9957.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "3b45b84a",
+  "bytes": 17157044,
+  "sha256": "7c44de64b64a01761b4885e1c83f5e6455ce5ef152e3f59ab1102e832fc906d0"
+ },
+ "Greetings/48. Hello/MVI_9982.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "c483b676",
+  "bytes": 11152784,
+  "sha256": "5270af2775b260ded4765852f120d31a3a54ec6eff4156ceae866d1e4c088568"
+ },
+ "Greetings/48. Hello/MVI_0039.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "9f74d6c9",
+  "bytes": 11769880,
+  "sha256": "6e2e022882d9e1eecc11b1e8a33370488b12eb7226409cc895e7a92ec8888f3f"
+ },
+ "Greetings/48. Hello/MVI_9984.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "33afcbc2",
+  "bytes": 10178964,
+  "sha256": "f41ac676eb1a1d85e7c7a6561fe50dc0abc1da7e2ddca3ed21612b62fc4e761f"
+ },
+ "Greetings/48. Hello/MVI_0029.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "5d9510e0",
+  "bytes": 13712892,
+  "sha256": "ee17e5ad43c8d2b926c609949a67b236c05b4889d91367af4886c1aa9a88cb52"
+ },
+ "Greetings/48. Hello/MVI_9914.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "095c8f72",
+  "bytes": 11887660,
+  "sha256": "433ca89d583bb8f7657c8402857047afa9e4de5874de1d746b569fc036da115b"
+ },
+ "Greetings/48. Hello/MVI_9956.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "48a89620",
+  "bytes": 16523716,
+  "sha256": "3805bf30af0f2a413b5196f3063cc0d7411c2700e71e31447e8a693b95106b6c"
+ },
+ "Greetings/48. Hello/MVI_9983.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "809f620c",
+  "bytes": 11626756,
+  "sha256": "2b66bdf3ca727ab3e40039f715430f2c72275babadf17de47393b1a13f6485da"
+ },
+ "Greetings/51. Good Morning/MVI_0042.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "5fc61e49",
+  "bytes": 18834564,
+  "sha256": "c85cc12ef7464a9cc0ad8f10b7a4c7f7067d824117c5a569756ee80728ba8439"
+ },
+ "Greetings/51. Good Morning/MVI_0044.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "c10974c2",
+  "bytes": 18754164,
+  "sha256": "07bb1994607309a6f1d2b555eaf52bde94df0712bd76b2509c454aed38268793"
+ },
+ "Greetings/51. Good Morning/MVI_0045.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "4ccc1b93",
+  "bytes": 19834888,
+  "sha256": "2d408fae109f75df5daff1bc5ca48a22dd8cf270d77486ad170d60563785a7fa"
+ },
+ "Greetings/51. Good Morning/MVI_0046.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "49abca0d",
+  "bytes": 14090892,
+  "sha256": "ba795d05a3780ec6f912b9f49e54eb84e9a1781a616cf705c67dc5c8341997d7"
+ },
+ "Greetings/51. Good Morning/MVI_0047.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "ee87551a",
+  "bytes": 13386028,
+  "sha256": "fe16322b28617ba1080f31ab40eeadb19a6487ed6e36e836a059ce6eb6af7561"
+ },
+ "Greetings/51. Good Morning/MVI_0048.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "92e19791",
+  "bytes": 9008624,
+  "sha256": "f59dc437c5cceaceef57abb95b3f41d8af3a13d142061d4d6f6f6be64a6343d5"
+ },
+ "Greetings/51. Good Morning/MVI_0098.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "fb177b80",
+  "bytes": 14729828,
+  "sha256": "9c22fb2be4fb378c9b2fcfab154cdf3cc96bdba06cfcad9118249d69d34be50b"
+ },
+ "Greetings/51. Good Morning/MVI_0100.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "655e35a8",
+  "bytes": 14161452,
+  "sha256": "d1dd7f56c8f61c32b4662f45aadc30da25a5cebb28cac9b9a0d993a5a6eedc42"
+ },
+ "Greetings/51. Good Morning/MVI_9932.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "f7202f7a",
+  "bytes": 12642280,
+  "sha256": "39360778b21769342c1edd2209d34be69410baaf158feea76b32b6871d0346db"
+ },
+ "Greetings/51. Good Morning/MVI_9933.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "23c34e27",
+  "bytes": 11981744,
+  "sha256": "24e7befc414aa7af04b22994be9fe88264234c323e56bd28bde3a12fa7878e27"
+ },
+ "Greetings/51. Good Morning/MVI_9968.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "be5f7ed6",
+  "bytes": 14908976,
+  "sha256": "621e8f66effb08233a81a2bcfc8271a49dca1b056adc29f08f96223c75b35d97"
+ },
+ "Greetings/51. Good Morning/MVI_9969.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "e234e416",
+  "bytes": 17269852,
+  "sha256": "10e75533df188aeea898d828d4452e1ee836c966a37a0d0ca9b4405917c3e091"
+ },
+ "Greetings/51. Good Morning/MVI_9970.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "b86a1e47",
+  "bytes": 17746444,
+  "sha256": "1a5af6c9fd11e8eef8906cff7beca8a46df88fc53efe4e274c80eeeb6b66b8a1"
+ },
+ "Greetings/51. Good Morning/MVI_9991.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "07cf5c19",
+  "bytes": 12696444,
+  "sha256": "7a074548b95a2fcf49efb672aedd9881a9dfd1e9494506346a9ee72c116d39c0"
+ },
+ "Greetings/51. Good Morning/MVI_9993.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "fabb8850",
+  "bytes": 14055496,
+  "sha256": "16cec1af7e7d4f78d4d969ff68df10bd25662dc4dbc83371b1b9a4ba1b286b78"
+ },
+ "Greetings/51. Good Morning/MVI_9935.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "d4e7d1af",
+  "bytes": 10835472,
+  "sha256": "a1241988bbcf90e1fa6536924322a48c96800c90a67d7528dc809c35658f0c32"
+ },
+ "Greetings/51. Good Morning/MVI_9971.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "65be648d",
+  "bytes": 16063788,
+  "sha256": "7de324af4448dd28d08e7e58e8b223166674b29a47dc779bc98c2ac57b5108c2"
+ },
+ "Greetings/51. Good Morning/MVI_0043.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "b52150bd",
+  "bytes": 18284864,
+  "sha256": "4cd718a586330c9ebbdc3d731c5734f971706bd040c1bdf263ac17d2c277a5a7"
+ },
+ "Greetings/51. Good Morning/MVI_0099.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "c9a6ccf5",
+  "bytes": 14863564,
+  "sha256": "9cd42c2723c21302802b3c87a71e6e050ed86fc4cb03b9db166a2ef832a401b4"
+ },
+ "Greetings/51. Good Morning/MVI_9934.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "eb981e43",
+  "bytes": 12547096,
+  "sha256": "1ba40edc9dcc3c38635e6ae4ca52731431f4ebbce8263c702e9823d6052e2910"
+ },
+ "Greetings/51. Good Morning/MVI_9992.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "6408d118",
+  "bytes": 12716592,
+  "sha256": "f6e46541836cbadd0d500a73a9bc3b128b3d433ac83da3eb4fd896643c9c9833"
+ },
+ "Greetings/55. Thank you/MVI_0006.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "71cddcf7",
+  "bytes": 11611048,
+  "sha256": "48cd9741b508b757fc0993430003ac4d5adc232ffb15ac9ed2683e301181491b"
+ },
+ "Greetings/55. Thank you/MVI_0007.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "095a909d",
+  "bytes": 12163160,
+  "sha256": "47eb5fb78575d04f5d48e6b3cb18e23d8a00653ae5348bcfe1035f792e956364"
+ },
+ "Greetings/55. Thank you/MVI_0008.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "a9b0d72b",
+  "bytes": 12309444,
+  "sha256": "f4e99f35acedebc09468004bc28c7ef9fd5c8a1fe0f8ea045abfb190e9e1d3fd"
+ },
+ "Greetings/55. Thank you/MVI_0058.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "816a1e34",
+  "bytes": 13534252,
+  "sha256": "58a0628626ae4a67e3ec619650f1f5a66bfd17858e04a40c8ae551d9e2ead048"
+ },
+ "Greetings/55. Thank you/MVI_0060_.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "b2c6de48",
+  "bytes": 17902844,
+  "sha256": "b496d8e7bdc4ad028dbe13dae6e698f4f978809e147e819a3dcc2681ab20917c"
+ },
+ "Greetings/55. Thank you/MVI_0061.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "a1e53719",
+  "bytes": 17957432,
+  "sha256": "edaaedb99183ef4b4feaab0e40883e5db75c20de96d1e88ca4d8562b2efda910"
+ },
+ "Greetings/55. Thank you/MVI_0062.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "947b3e77",
+  "bytes": 17267580,
+  "sha256": "14364a2d791bfe02fa7a79d69fb1af7d87e13036d7821f582a59e16199e71c9f"
+ },
+ "Greetings/55. Thank you/MVI_0063.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "59917d73",
+  "bytes": 19074660,
+  "sha256": "b25cc1c196f795955b82501d4559c8b4ce4b40aac261ab14f2ceb0c91223869f"
+ },
+ "Greetings/55. Thank you/MVI_0112.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "1f582b90",
+  "bytes": 16705156,
+  "sha256": "1bb3f9eaba2de30883c357583c70286cb66995d9348c2d1bd71966c6a03d2610"
+ },
+ "Greetings/55. Thank you/MVI_0113.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "8bdd9174",
+  "bytes": 17971356,
+  "sha256": "4eb9c5dcb47817c5487aa3c3c1b2a128e907f46bc539d53f9f8045e33f25fb99"
+ },
+ "Greetings/55. Thank you/MVI_9949.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "3e960d89",
+  "bytes": 12565248,
+  "sha256": "0f5f74e86e149b1d50475d28c9ab9c2f6c17f83d1a8a67b1d6976619a80527be"
+ },
+ "Greetings/55. Thank you/MVI_9951.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "cfb5c4f9",
+  "bytes": 12040436,
+  "sha256": "3d35c49642da05063dc366475c097d8c36723a519568b446e5dcd7c7690ae327"
+ },
+ "Greetings/55. Thank you/MVI_9984.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "0024635e",
+  "bytes": 13244668,
+  "sha256": "9a03246a951802e7a34fe19d096bdd5838884dd775dd11eb83d61546bdb9c1b2"
+ },
+ "Greetings/55. Thank you/MVI_9985.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "ef14834e",
+  "bytes": 14458472,
+  "sha256": "bbf47dbdf254daf106083a37d2401775c44ef152fe7ad586976176fe1386c3dc"
+ },
+ "Greetings/55. Thank you/MVI_9986.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "0b23f6fe",
+  "bytes": 12043648,
+  "sha256": "1846a2b304d110c3d12cd5e05da16637a9c36d0f83e8d781c3a1adee58b7787c"
+ },
+ "Greetings/55. Thank you/MVI_9950.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "de8e5518",
+  "bytes": 11518864,
+  "sha256": "a97fd3fe34c4511ff4f6a9fefe3d3b5d2fae08fd0cde4169aca2d14e137d26a5"
+ },
+ "Greetings/55. Thank you/MVI_9987.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "53905d50",
+  "bytes": 13638524,
+  "sha256": "3332e7644e510bea2b1cec28e622d9f4604bc63925bd8e0afe784b4f3e0b228b"
+ },
+ "Greetings/55. Thank you/MVI_0059.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "9890aca9",
+  "bytes": 12591164,
+  "sha256": "2d3729cd308395cabc8a2070355d6e47b7a32f16f3d929e5048a967cc5f2838a"
+ },
+ "Greetings/55. Thank you/MVI_0060.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "1577caab",
+  "bytes": 12557288,
+  "sha256": "637341578712a2db7997e05c214afec3e2f299eef445f49b6e9bba905e2b8bb1"
+ },
+ "Greetings/55. Thank you/MVI_0111.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "5fac15ed",
+  "bytes": 13864876,
+  "sha256": "fcb154ad790e05ed4c0f146e19131418815c0e4cb68eed2f5b790a74b184f496"
+ },
+ "Greetings/55. Thank you/MVI_9948.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "96638b30",
+  "bytes": 11864028,
+  "sha256": "916bacee008b83b3ea910a08478ce199045c438a1e05e76cb2188d9e38dcc50f"
+ },
+ "Adjectives/3. happy/MVI_5183.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "29db0c6f",
+  "bytes": 16016672,
+  "sha256": "5b1a2c7663547235ad27236185a4515723a5247a6ed163dfb57a0f74e2f9bd40"
+ },
+ "Adjectives/3. happy/MVI_5184.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "a1d9092f",
+  "bytes": 15589656,
+  "sha256": "a71dd32805a39403b2b7d1149e43ca32ce2fac2b6d089044a0faf2c20573b41b"
+ },
+ "Adjectives/3. happy/MVI_5185.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "0d538db1",
+  "bytes": 17610096,
+  "sha256": "6c0f0eb16291e5d6ee560195fabe2b261ca17aeff515760d5a88c27c5abf291f"
+ },
+ "Adjectives/3. happy/MVI_5263.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "f90979ed",
+  "bytes": 11577300,
+  "sha256": "a786c5d1cbc4dca564c569f300b0e37b630355448ca8b849fc61bfc0e04dbefa"
+ },
+ "Adjectives/3. happy/MVI_5341.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "37599e32",
+  "bytes": 8952348,
+  "sha256": "284abf2590356a776273048d00c4b6dddec8bdc3a65362f26123757626b39c99"
+ },
+ "Adjectives/3. happy/MVI_5343.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "43c9e33f",
+  "bytes": 16145312,
+  "sha256": "c329e32e3ee99c846b41f5af0d5aab96ec98cba594f031d3303c087ba049cb9a"
+ },
+ "Adjectives/3. happy/MVI_9295.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "ead48281",
+  "bytes": 10462608,
+  "sha256": "707004806599b56b8d5febfebf896bf19bfbfa73021fc3c4ab65343428751148"
+ },
+ "Adjectives/3. happy/MVI_9296.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "53f334b9",
+  "bytes": 11152836,
+  "sha256": "25be47332c1ae7d45128fd33956354ff5ca529f66bf5676ccc85467fce8020a0"
+ },
+ "Adjectives/3. happy/MVI_9297.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "50e039fe",
+  "bytes": 10457168,
+  "sha256": "a40ee52293a10cc78e8b48af0648af1f2d28aee64cc5c538608d5c1b295be641"
+ },
+ "Adjectives/3. happy/MVI_9374.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "263c0d5c",
+  "bytes": 9714504,
+  "sha256": "c88d93215ca1faf046a3c3c38437dd554c420dfc8d9561caa0cae52652a773ce"
+ },
+ "Adjectives/3. happy/MVI_9376.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "451d157a",
+  "bytes": 7552304,
+  "sha256": "40350204b2e4353aa0a569df23305558faf29b248c39624b3e8209bff7823153"
+ },
+ "Adjectives/3. happy/MVI_9454.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "16cbb875",
+  "bytes": 9549268,
+  "sha256": "b0dcd6b84f41db24cb4ab33083cd57dbf94ac0e8a3d76ded3ad1544c790d8eee"
+ },
+ "Adjectives/3. happy/MVI_9455.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "8babe5d1",
+  "bytes": 11264112,
+  "sha256": "e8f5b292066272fe3effd7bf36c00280184cd7473c1f9d64bcdf5ca405b6e16d"
+ },
+ "Adjectives/3. happy/MVI_9540.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "99e1947a",
+  "bytes": 11215996,
+  "sha256": "4efc395598f17254af2582c276315149cfa991d342b650d34ed8001aa13fecb6"
+ },
+ "Adjectives/3. happy/MVI_9541.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "f19da9cd",
+  "bytes": 12612788,
+  "sha256": "862c1b482ca8bc965cc6cd34869f690a42f54351c4fbd185babb11d4e6c39b89"
+ },
+ "Adjectives/3. happy/MVI_9375.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "8aefd89b",
+  "bytes": 8779884,
+  "sha256": "bcdc19294cb4c077e3e0f237c8549e6caba2e2bbab3ce186fe4831a34eb1619b"
+ },
+ "Adjectives/3. happy/MVI_9456.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "2c8df7ab",
+  "bytes": 9356140,
+  "sha256": "f1b5b78b95bb6bab9b68f8c4a8e48e080707f7a44473dd903c07fdc1e8758d6d"
+ },
+ "Adjectives/3. happy/MVI_5264.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "e8587831",
+  "bytes": 12253500,
+  "sha256": "c757f2b353bdce128668e0a24aa266983c9379c1a3e4b386124a0d973e009ae0"
+ },
+ "Adjectives/3. happy/MVI_5265.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "6f6b586c",
+  "bytes": 10278352,
+  "sha256": "182e92dcb687e4f3c123f1354cdd5243866bbcac24c562ccadc23e4b150f63f1"
+ },
+ "Adjectives/3. happy/MVI_5342.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "0bf69ea4",
+  "bytes": 11678420,
+  "sha256": "8f07692f13b84ee58fbe08a9989375524b323b020fb86b3b80a68a406848173e"
+ },
+ "Adjectives/3. happy/MVI_9542.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "7888bd35",
+  "bytes": 12873880,
+  "sha256": "a3cfd335d49ce485eb304557b2778b5e3e0788201638b89a50174e3f4b944a3e"
+ },
+ "Adjectives/1. loud/MVI_5177.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "fadfb21d",
+  "bytes": 12440256,
+  "sha256": "f0009305f7b3947040e24124b3cd5c1915fc4f77df841f58a71bb48f396cdf30"
+ },
+ "Adjectives/1. loud/MVI_5178.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "720f005d",
+  "bytes": 14287388,
+  "sha256": "73348db0ad5b7b9dd6ebef0f654189677744997e0e15a16dd2889fb7e93e1858"
+ },
+ "Adjectives/1. loud/MVI_5179.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "b141e123",
+  "bytes": 14980536,
+  "sha256": "4a91de1dc8c8fe7e3fb1973b5d972998b172bd547e08355ef74db73c3ef4da05"
+ },
+ "Adjectives/1. loud/MVI_5258.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "16faa3f5",
+  "bytes": 16769692,
+  "sha256": "7c3e288672120520f4a7f085aefd5b4341535f0172ae2616118d239f444c0316"
+ },
+ "Adjectives/1. loud/MVI_5259.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "d1d4274c",
+  "bytes": 13928468,
+  "sha256": "bb081903e12d3ce6fcfc74ff2e8c9b0adc840fc7ef74661c6a454524c680df61"
+ },
+ "Adjectives/1. loud/MVI_5335.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "9173bd0b",
+  "bytes": 9890788,
+  "sha256": "3d810efc90ca21974eb5331a27fccb21310af01507893c00796514041cdc005a"
+ },
+ "Adjectives/1. loud/MVI_5336.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "f9a570cf",
+  "bytes": 9062596,
+  "sha256": "50ef967ae8ad9809fedc822c2f23eaa853045f1d08496940d4fc47aa642ff115"
+ },
+ "Adjectives/1. loud/MVI_9291.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "5d7a97cf",
+  "bytes": 14090016,
+  "sha256": "a6d84a39b3fd1ca948c4195c3ada8b1245f23c687a00b069fe83c5161242ad71"
+ },
+ "Adjectives/1. loud/MVI_9368.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "962edf01",
+  "bytes": 10100644,
+  "sha256": "ee06efd554a211f69f0e76150e6844cb0778491082bdbcc24d607978c5c957df"
+ },
+ "Adjectives/1. loud/MVI_9370.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "0c2c9949",
+  "bytes": 9887232,
+  "sha256": "7672248be2226b67bf8cb6c08a9268f6b67d154560aeb4d6a4baa3146db292d0"
+ },
+ "Adjectives/1. loud/MVI_9449.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "583d2480",
+  "bytes": 10128464,
+  "sha256": "6384d28b5b1e1248b2eefd4a7ceab770405e25bf3391e4b04a2a4c52e10cf429"
+ },
+ "Adjectives/1. loud/MVI_9450.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "95962620",
+  "bytes": 10956268,
+  "sha256": "b7a094da8ea2be24b9bfffc4e94154f1cb9cacc8bd0aad71663a84ba1df645e8"
+ },
+ "Adjectives/1. loud/MVI_9534.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "622e80a5",
+  "bytes": 12496628,
+  "sha256": "cfe2ee9aa58631f43676cc21ee8c0f89e77d909659a068040e10f17a4b67ff4a"
+ },
+ "Adjectives/1. loud/MVI_9535.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "98eb1f51",
+  "bytes": 14742260,
+  "sha256": "786a241632bf1325cdb0286edf14dc6b1d09282aed9fd15602bfa839338be2ab"
+ },
+ "Adjectives/1. loud/MVI_9536.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "6812a8b4",
+  "bytes": 12661860,
+  "sha256": "5c908b7752480188c549571e5072ad4aa439bf6af1aee507fceacb61c2c9486a"
+ },
+ "Adjectives/1. loud/MVI_5337.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "b979d501",
+  "bytes": 10493840,
+  "sha256": "3d158ddae9212916c3bad9e0131f3df2a6f49a0887f715519d5d1f01ef529475"
+ },
+ "Adjectives/1. loud/MVI_9290.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "7285246e",
+  "bytes": 14436544,
+  "sha256": "3a16b18a8d11724409808657328c4856f7496ca9dbb91933ee2d6d8b0f4de072"
+ },
+ "Adjectives/1. loud/MVI_5257.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "8b05c4b2",
+  "bytes": 11177664,
+  "sha256": "7e2f4252efdab715d9f4103fa71a133c4af572c1d3da4762b7633b6846325ec3"
+ },
+ "Adjectives/1. loud/MVI_9289.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "c8248ee1",
+  "bytes": 12174960,
+  "sha256": "eca4bbca9bc5dce2d0ed16847eae7089d7b56d81ab94d3c1b2905f7c8e200086"
+ },
+ "Adjectives/1. loud/MVI_9369.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "74529ef3",
+  "bytes": 10279216,
+  "sha256": "94dc6c4c79dfbc0792860b2f01cf91df1a03fe97d3de35fdbfa5c80bf52c13fa"
+ },
+ "Adjectives/1. loud/MVI_9448.MOV": {
+  "source": "zenodo:4010759",
+  "crc32": "5934a295",
+  "bytes": 12178872,
+  "sha256": "4d307df542d28d3eb1fba3f7127caa70ddd6fb0b4cf64d024d6c1f84a55667de"
+ }
+}
